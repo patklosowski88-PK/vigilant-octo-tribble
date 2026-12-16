@@ -58,19 +58,33 @@
         <div class="text-center mb-16">
             <h1 class="text-4xl md:text-5xl font-bold text-white">Graphic Design, Motion & Video</h1>
             <p class="text-lg text-gray-400 mt-4 max-w-3xl mx-auto">
-                Poster layouts, promotional graphics, motion, and short-form video, built in Photoshop, Illustrator, After Effects, and Premiere Pro. Graphic design is up top. Motion and editing follow.
+                Graphic design, poster layouts, motion graphics, and video editing across Adobe Photoshop, Illustrator, After Effects, and Premiere Pro, backed by a VFX compositing eye for detail.
             </p>
         </div>
 
         <section class="mb-20">
             <h2 class="text-2xl font-bold text-white border-b-2 border-gray-700 pb-2 mb-3">Graphic Design & Posters</h2>
             <p class="text-gray-400 mb-8 max-w-3xl">Vertical pieces stay at their natural proportions. Click one to inspect type, lighting, and compositing full screen.</p>
-            <div id="poster-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 items-start">
-                <figure class="poster-item cursor-pointer group" data-caption="Lost Lands — Dino Silhouette Edit" data-tool="Adobe Photoshop">
-                    <img src="https://live.staticflickr.com/65535/54875377260_8497e501ff_b.jpg" alt="Lost Lands dino silhouette edit" class="w-full h-auto rounded-lg shadow-lg bg-gray-900">
+            <div id="poster-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+                <figure class="poster-item cursor-pointer" data-title="Jeremy Myat — Junior Grand Champion" data-caption="10th Annual Tournament (May 2025) • Adobe Photoshop">
+                    <img src="images/poster-jeremy-2025.jpg" alt="Jeremy Myat — Junior Grand Champion" class="w-full h-auto rounded-lg shadow-lg bg-gray-900">
                     <figcaption class="mt-3">
-                        <p class="text-white font-medium">Lost Lands — Dino Silhouette Edit</p>
-                        <p class="text-sm text-blue-300">Adobe Photoshop</p>
+                        <p class="text-white font-medium">Jeremy Myat — Junior Grand Champion</p>
+                        <p class="text-sm text-gray-400">10th Annual Tournament (May 2025) • Adobe Photoshop</p>
+                    </figcaption>
+                </figure>
+                <figure class="poster-item cursor-pointer" data-title="Nicholas Tsai — Senior Grand Champion" data-caption="10th Annual Tournament (May 2025) • Adobe Photoshop">
+                    <img src="images/poster-nicholas-2025.jpg" alt="Nicholas Tsai — Senior Grand Champion" class="w-full h-auto rounded-lg shadow-lg bg-gray-900">
+                    <figcaption class="mt-3">
+                        <p class="text-white font-medium">Nicholas Tsai — Senior Grand Champion</p>
+                        <p class="text-sm text-gray-400">10th Annual Tournament (May 2025) • Adobe Photoshop</p>
+                    </figcaption>
+                </figure>
+                <figure class="poster-item cursor-pointer" data-title="Alvin Tsang — Grand Champion" data-caption="Tournament Series (June 2024) • Adobe Photoshop">
+                    <img src="images/poster-alvin-2024.jpg" alt="Alvin Tsang — Grand Champion" class="w-full h-auto rounded-lg shadow-lg bg-gray-900">
+                    <figcaption class="mt-3">
+                        <p class="text-white font-medium">Alvin Tsang — Grand Champion</p>
+                        <p class="text-sm text-gray-400">Tournament Series (June 2024) • Adobe Photoshop</p>
                     </figcaption>
                 </figure>
             </div>
@@ -120,12 +134,12 @@
                     <tbody class="divide-y divide-gray-700">
                         <tr class="hover:bg-gray-800 transition-colors">
                             <td class="p-4 font-medium text-white">Poster & Promotional Design</td>
-                            <td class="p-4 text-gray-300">Layout Composition, Typography, Photo Compositing, Visual Hierarchy.</td>
+                            <td class="p-4 text-gray-300">Layout Composition, Typography, Photo Compositing, Brand Consistency.</td>
                             <td class="p-4 text-gray-300">Adobe Photoshop, Adobe Illustrator</td>
                         </tr>
                         <tr class="hover:bg-gray-800 transition-colors">
                             <td class="p-4 font-medium text-white">Brand Animation & Openers</td>
-                            <td class="p-4 text-gray-300">Motion Graphics, Kinetic Typography, Visual Branding.</td>
+                            <td class="p-4 text-gray-300">Motion Graphics, Creative Typography, Visual Branding.</td>
                             <td class="p-4 text-gray-300">Adobe After Effects</td>
                         </tr>
                         <tr class="hover:bg-gray-800 transition-colors">
@@ -186,8 +200,8 @@
                     const img = item.querySelector('img');
                     lightboxImg.src = img.src;
                     lightboxImg.alt = img.alt;
-                    lightboxCaption.textContent = item.dataset.caption;
-                    lightboxTool.textContent = item.dataset.tool;
+                    lightboxCaption.textContent = item.dataset.title;
+                    lightboxTool.textContent = item.dataset.caption;
                     lightbox.classList.remove('hidden');
                     lightbox.classList.add('flex');
                 });
