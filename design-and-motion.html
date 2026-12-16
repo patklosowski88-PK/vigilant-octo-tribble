@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphic Design, Motion & Video | Patrick Klosowski</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827;
+            color: #d1d5db;
+        }
+        .nav-link {
+            transition: color 0.3s ease, border-bottom-color 0.3s ease;
+            border-bottom: 2px solid transparent;
+        }
+        .nav-link:hover {
+            color: #ffffff;
+            border-bottom-color: #3b82f6;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header id="header" class="bg-gray-900/80 backdrop-blur-sm sticky top-0 left-0 right-0 z-50 border-b border-gray-700">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold text-white">
+                    <a href="index.html">PK</a>
+                </div>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="index.html#home" class="nav-link py-2">Home</a>
+                    <a href="index.html#projects" class="nav-link py-2">Projects</a>
+                    <a href="gallery.html" class="nav-link py-2">Gallery</a>
+                    <a href="index.html#about" class="nav-link py-2">About</a>
+                    <a href="index.html#contact" class="nav-link py-2">Get in Touch</a>
+                </nav>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-white" aria-label="Open menu">
+                        <i data-lucide="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800">
+            <a href="index.html#home" class="block py-3 px-6 text-center hover:bg-gray-700">Home</a>
+            <a href="index.html#projects" class="block py-3 px-6 text-center hover:bg-gray-700">Projects</a>
+            <a href="gallery.html" class="block py-3 px-6 text-center hover:bg-gray-700">Gallery</a>
+            <a href="index.html#about" class="block py-3 px-6 text-center hover:bg-gray-700">About</a>
+            <a href="index.html#contact" class="block py-3 px-6 text-center hover:bg-gray-700">Get in Touch</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-16">
+        <div class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-bold text-white">Graphic Design, Motion & Video</h1>
+            <p class="text-lg text-gray-400 mt-4 max-w-3xl mx-auto">
+                Poster layouts, promotional graphics, motion, and short-form video, built in Photoshop, Illustrator, After Effects, and Premiere Pro. Graphic design is up top. Motion and editing follow.
+            </p>
+        </div>
+
+        <section class="mb-20">
+            <h2 class="text-2xl font-bold text-white border-b-2 border-gray-700 pb-2 mb-3">Graphic Design & Posters</h2>
+            <p class="text-gray-400 mb-8 max-w-3xl">Vertical pieces stay at their natural proportions. Click one to inspect type, lighting, and compositing full screen.</p>
+            <div id="poster-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 items-start">
+                <figure class="poster-item cursor-pointer group" data-caption="Lost Lands — Dino Silhouette Edit" data-tool="Adobe Photoshop">
+                    <img src="https://live.staticflickr.com/65535/54875377260_8497e501ff_b.jpg" alt="Lost Lands dino silhouette edit" class="w-full h-auto rounded-lg shadow-lg bg-gray-900">
+                    <figcaption class="mt-3">
+                        <p class="text-white font-medium">Lost Lands — Dino Silhouette Edit</p>
+                        <p class="text-sm text-blue-300">Adobe Photoshop</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-2xl font-bold text-white border-b-2 border-gray-700 pb-2 mb-8">Motion Graphics & Video Editing</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <figure>
+                    <div style="padding:56.25% 0 0 0;position:relative;" class="rounded-lg shadow-lg overflow-hidden bg-black">
+                        <iframe src="https://player.vimeo.com/video/1125063222?title=0&byline=0&portrait=0&badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="EMA Logo Animation"></iframe>
+                    </div>
+                    <figcaption class="mt-3 text-sm text-gray-400">EMA Logo Animation</figcaption>
+                </figure>
+                <figure>
+                    <div style="padding:56.25% 0 0 0;position:relative;" class="rounded-lg shadow-lg overflow-hidden bg-black">
+                        <iframe src="https://player.vimeo.com/video/1125053986?title=0&byline=0&portrait=0&badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Langley Graphics Video"></iframe>
+                    </div>
+                    <figcaption class="mt-3 text-sm text-gray-400">Langley Graphics</figcaption>
+                </figure>
+                <figure>
+                    <div style="padding:56.25% 0 0 0;position:relative;" class="rounded-lg shadow-lg overflow-hidden bg-black">
+                        <iframe src="https://player.vimeo.com/video/1125063395?title=0&byline=0&portrait=0&badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="PK Aerials Motion Graphic"></iframe>
+                    </div>
+                    <figcaption class="mt-3 text-sm text-gray-400">PK Aerials Motion Graphic</figcaption>
+                </figure>
+                <figure>
+                    <div style="padding:56.25% 0 0 0;position:relative;" class="rounded-lg shadow-lg overflow-hidden bg-black">
+                        <iframe src="https://player.vimeo.com/video/1125064543?title=0&byline=0&portrait=0&badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="JesikaKula Intro"></iframe>
+                    </div>
+                    <figcaption class="mt-3 text-sm text-gray-400">Jesika Kula Intro</figcaption>
+                </figure>
+            </div>
+        </section>
+        <script src="https://player.vimeo.com/api/player.js"></script>
+
+        <div class="bg-gray-900/50 rounded-lg shadow-xl overflow-hidden">
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead class="bg-gray-800">
+                        <tr>
+                            <th class="p-4 text-sm font-semibold text-white tracking-wider">Project Focus</th>
+                            <th class="p-4 text-sm font-semibold text-white tracking-wider">Core Skills Demonstrated</th>
+                            <th class="p-4 text-sm font-semibold text-white tracking-wider">Software Used</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-700">
+                        <tr class="hover:bg-gray-800 transition-colors">
+                            <td class="p-4 font-medium text-white">Poster & Promotional Design</td>
+                            <td class="p-4 text-gray-300">Layout Composition, Typography, Photo Compositing, Visual Hierarchy.</td>
+                            <td class="p-4 text-gray-300">Adobe Photoshop, Adobe Illustrator</td>
+                        </tr>
+                        <tr class="hover:bg-gray-800 transition-colors">
+                            <td class="p-4 font-medium text-white">Brand Animation & Openers</td>
+                            <td class="p-4 text-gray-300">Motion Graphics, Kinetic Typography, Visual Branding.</td>
+                            <td class="p-4 text-gray-300">Adobe After Effects</td>
+                        </tr>
+                        <tr class="hover:bg-gray-800 transition-colors">
+                            <td class="p-4 font-medium text-white">Corporate & Informational</td>
+                            <td class="p-4 text-gray-300">Tracking, Graphics Integration, Data Visualization, Editing.</td>
+                            <td class="p-4 text-gray-300">Adobe Premiere Pro, After Effects</td>
+                        </tr>
+                        <tr class="hover:bg-gray-800 transition-colors">
+                            <td class="p-4 font-medium text-white">Social Content & Engagement</td>
+                            <td class="p-4 text-gray-300">Fast-Paced Narrative Editing, Pacing, Visual Storytelling, Quick Turnaround.</td>
+                            <td class="p-4 text-gray-300">Adobe Premiere Pro</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <div id="lightbox" class="fixed inset-0 bg-black/85 z-[60] hidden items-center justify-center p-4">
+        <button id="lightbox-close" class="absolute top-6 right-6 text-white text-4xl leading-none" aria-label="Close">&times;</button>
+        <div class="max-w-5xl w-full flex flex-col items-center">
+            <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[80vh] w-auto h-auto object-contain rounded">
+            <p id="lightbox-caption" class="mt-4 text-center text-white"></p>
+            <p id="lightbox-tool" class="text-sm text-blue-300"></p>
+        </div>
+    </div>
+
+    <footer class="bg-gray-900 border-t border-gray-700 mt-16">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <p class="text-sm text-gray-500">&copy; 2027 Patrick Klosowski. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            lucide.createIcons();
+
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+            const lightboxTool = document.getElementById('lightbox-tool');
+            const lightboxClose = document.getElementById('lightbox-close');
+
+            const closeLightbox = () => {
+                lightbox.classList.add('hidden');
+                lightbox.classList.remove('flex');
+                lightboxImg.src = '';
+            };
+
+            document.querySelectorAll('.poster-item').forEach(item => {
+                item.addEventListener('click', () => {
+                    const img = item.querySelector('img');
+                    lightboxImg.src = img.src;
+                    lightboxImg.alt = img.alt;
+                    lightboxCaption.textContent = item.dataset.caption;
+                    lightboxTool.textContent = item.dataset.tool;
+                    lightbox.classList.remove('hidden');
+                    lightbox.classList.add('flex');
+                });
+            });
+
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) closeLightbox();
+            });
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) closeLightbox();
+            });
+        });
+    </script>
+</body>
+</html>
